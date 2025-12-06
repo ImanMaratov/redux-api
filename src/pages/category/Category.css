@@ -1,0 +1,92 @@
+.container2 {
+	width: 100%;
+	padding: 40px 20px;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	gap: 30px;
+	animation: fadeIn 0.8s ease forwards;
+}
+
+
+.card2 {
+	background: #ffffff;
+	border-radius: 18px;
+	padding: 20px;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+	transition: transform 0.35s ease, box-shadow 0.35s ease;
+	cursor: pointer;
+	overflow: hidden;
+	position: relative;
+}
+
+
+.card2:hover {
+	transform: translateY(-10px) scale(1.03);
+	box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+.card2::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(
+		135deg,
+		rgba(255, 186, 77, 0.25),
+		rgba(255, 118, 117, 0.25)
+	);
+	opacity: 0;
+	transition: 0.35s ease;
+}
+
+.card2:hover::before {
+	opacity: 1;
+}
+
+
+.card2 img {
+	width: 100%;
+	border-radius: 14px;
+	margin-bottom: 14px;
+	transition: transform 0.4s ease;
+}
+
+.card2:hover img {
+	transform: scale(1.07);
+}
+
+
+.card2 h1 {
+	font-size: 24px;
+	margin-bottom: 10px;
+	color: #333;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+
+.card2 p {
+	font-size: 15px;
+	line-height: 1.45;
+	color: #555;
+	height: 120px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(15px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+a {
+	text-decoration: none;
+}

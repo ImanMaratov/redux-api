@@ -1,0 +1,63 @@
+.detail-meal-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 900px;
+	margin: 40px auto;
+	padding: 30px;
+	background: linear-gradient(145deg, #1e1e1e, #2c2c2c);
+	border-radius: 20px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detail-meal-container {
+	transform: translateY(-5px);
+	box-shadow: 0 12px 25px rgba(0, 0, 0, 0.8);
+}
+
+.detail-meal-img {
+	width: 100%;
+	max-width: 500px;
+	border-radius: 15px;
+	margin-bottom: 20px;
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.detail-meal-title {
+	font-size: 2.2rem;
+	margin: 10px 0;
+	text-align: center;
+	color: #fff;
+}
+
+.detail-meal-category {
+	font-size: 1.3rem;
+	color: #ffa500;
+	margin: 5px 0;
+}
+
+.detail-meal-area {
+	font-size: 1rem;
+	color: #cccccc;
+	margin-bottom: 15px;
+}
+
+.detail-meal-instructions {
+	font-size: 1rem;
+	line-height: 1.6;
+	text-align: justify;
+	color: #e0e0e0;
+}
+
+@media (max-width: 600px) {
+	.detail-meal-title {
+		font-size: 1.6rem;
+	}
+	.detail-meal-category {
+		font-size: 1.1rem;
+	}
+	.detail-meal-instructions {
+		font-size: 0.9rem;
+	}
+}
